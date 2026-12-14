@@ -1,3 +1,9 @@
+"""Write the one-line late excuse the judge will read.
+
+The joke: sitting on the bed just to put shoes on is the moment
+resolve collapses, so the bed negotiates like it has leverage.
+"""
+
 import os
 
 EXCUSE = (
